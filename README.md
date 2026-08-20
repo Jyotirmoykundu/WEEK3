@@ -1,7 +1,7 @@
 # Data Visualization and Reporting with Python
 
 **Week 3 Task — Business Analytics Internship**
-**Full written report:** submitted separately as `Data_Visualization_and_Reporting.docx`
+**Full written report:**
 
 ## Overview
 
